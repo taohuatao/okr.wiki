@@ -5,6 +5,8 @@ dsm 链接: https://pan.baidu.com/s/12E3_IgVEHJBNnpIuGTvwvA 密码: 5m6k
 
 icp_new 链接: https://pan.baidu.com/s/1xwxbBXPSR_iXLJuus1m4_A 密码: w933
 
+dsm 完整版链接: https://pan.baidu.com/s/1oge7P8n8yPjSORDPoJ4eKA 密码: 8e7w
+
 CREATE TABLE `task_assign` (
   `id` int(11) NOT NULL AUTO_INCREMENT,
   `code` varchar(255) DEFAULT NULL COMMENT '任务编号',
